@@ -13,14 +13,15 @@ We maintain open, studio-tested specification documents, structured FF&E dataset
 
 ## Open Tools & Technical Specifications
 
-We maintain **three live, zero-dependency open tools** on GitHub Pages across our public repositories:
+We maintain **five live, zero-dependency open tools** on GitHub Pages across our public repositories:
 
 | Resource | Type | Live Link |
 |---|---|---|
-| **Wall Art Sizing & Lighting Specification Hub** | Static Docs & Index (`wall-art-sizing-and-lighting-spec`) | [oarartstudio.github.io/wall-art-sizing-and-lighting-spec/](https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/) |
-| **Interactive Wall Art Size & Lighting Calculator** | Zero-Dependency Web Tool (MIT) | [oarartstudio.github.io/wall-art-sizing-and-lighting-spec/calculator/](https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/calculator/) |
-| **Heavy Wall Art Mounting & Anchor Load Calculator** *(New)* | Weight, Stud Alignment & Crate Clearance Tool (MIT) | [oarartstudio.github.io/heavy-wall-art-mounting-and-load-calculator/](https://oarartstudio.github.io/heavy-wall-art-mounting-and-load-calculator/) |
-| **Photo-to-Oil Painting Resolution & Crop Checker** *(New)* | 100% Browser-Local Canvas Checker — Zero Uploads (MIT) | [oarartstudio.github.io/photo-to-oil-painting-resolution-and-crop-checker/](https://oarartstudio.github.io/photo-to-oil-painting-resolution-and-crop-checker/) |
+| **1. Wall Art Sizing & Lighting Specification Hub + Calculator** | Static Docs & Interactive Tool (MIT / CC BY 4.0) | [Hub](https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/) · [Calculator](https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/calculator/) |
+| **2. Gallery Wall, Diptych & Triptych Drill-Hole Coordinate Planner** *(New)* | SVG Elevation & Printable Drill Blueprint Tool (MIT) | [oarartstudio.github.io/gallery-wall-layout-and-spacing-planner/](https://oarartstudio.github.io/gallery-wall-layout-and-spacing-planner/) |
+| **3. Heavy Wall Art Mounting & Anchor Load Calculator** | Weight, Stud Alignment & Crate Clearance Tool (MIT) | [oarartstudio.github.io/heavy-wall-art-mounting-and-load-calculator/](https://oarartstudio.github.io/heavy-wall-art-mounting-and-load-calculator/) |
+| **4. US Wall Paint Palette & 3D Relief Contrast Previewer** *(New)* | BM Swiss Coffee / SW Alabaster × 2700K–5000K Shadow Simulator (MIT) | [oarartstudio.github.io/room-palette-and-wall-art-contrast-checker/](https://oarartstudio.github.io/room-palette-and-wall-art-contrast-checker/) |
+| **5. Photo-to-Oil Painting Resolution & Crop Checker** | 100% Browser-Local Canvas Checker — Zero Uploads (MIT) | [oarartstudio.github.io/photo-to-oil-painting-resolution-and-crop-checker/](https://oarartstudio.github.io/photo-to-oil-painting-resolution-and-crop-checker/) |
 | **Guide 01 · Sofa, Bed & Open-Wall Proportion** | Technical Reference (Markdown) | [docs/01-sofa-and-bed-proportion-guide.md](https://github.com/OARARTStudio/wall-art-sizing-and-lighting-spec/blob/main/docs/01-sofa-and-bed-proportion-guide.md) |
 | **Guide 02 · Lighting 3D Textured Acrylic Art** | Technical Reference (Markdown) | [docs/02-lighting-3d-textured-acrylic-art.md](https://github.com/OARARTStudio/wall-art-sizing-and-lighting-spec/blob/main/docs/02-lighting-3d-textured-acrylic-art.md) |
 | **Guide 03 · Pre-Shipment Approval, Export Crating & Wall-Mounting Spec** | Long-Form Web Article & Markdown | [Read Web Article](https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/articles/pre-shipment-approval-and-crating-guide/) · [Markdown Source](https://github.com/OARARTStudio/wall-art-sizing-and-lighting-spec/blob/main/docs/03-pre-shipment-approval-crating-and-installation-spec.md) |
@@ -31,11 +32,12 @@ We maintain **three live, zero-dependency open tools** on GitHub Pages across ou
 
 Designed for FF&E schedules, spreadsheets, design documentation, and automated room-planning workflows:
 
-- **Furniture-to-Wall-Art Sizing & Crating Reference (JSON):** [`data/furniture-to-wall-art-sizes.json`](https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/data/furniture-to-wall-art-sizes.json) — 10 standard US residential placements (60–108 in sofas, Queen/King/Cal King headboards, consoles, dining sideboards) in imperial and metric units, plus measured export crating & mounting benchmarks.
-- **Furniture-to-Wall-Art Sizing Reference (CSV):** [`data/furniture-to-wall-art-sizes.csv`](https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/data/furniture-to-wall-art-sizes.csv) — Spreadsheet-ready table for Excel, Notion, and Airtable.
-- **Lighting Kelvin & Raking-Shadow Geometry (JSON):** [`data/lighting-kelvin-and-shadow-angle.json`](https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/data/lighting-kelvin-and-shadow-angle.json) — Engineering matrix covering `2700K`, `3000K`, `3500K`, and `North Daylight` across `25°–45°` incidence angles for unglazed matte mineral acrylic relief under `1 cm`.
-- **Heavy Wall Art Mounting & Export Crate Load Benchmarks (JSON / CSV):** [`mounting-load-benchmarks.json`](https://oarartstudio.github.io/heavy-wall-art-mounting-and-load-calculator/data/mounting-load-benchmarks.json) · [`mounting-load-benchmarks.csv`](https://oarartstudio.github.io/heavy-wall-art-mounting-and-load-calculator/data/mounting-load-benchmarks.csv) — Measured crate vs. uncrated hanging weights (`23.3 kg`, `35.8 kg`, `32.8 kg`) and 4:1 substrate working loads.
-- **Custom Oil Painting Canvas Aspect Ratios & Photo Resolution Reference (JSON / CSV):** [`oil-canvas-aspect-ratios.json`](https://oarartstudio.github.io/photo-to-oil-painting-resolution-and-crop-checker/data/oil-canvas-aspect-ratios.json) · [`oil-canvas-aspect-ratios.csv`](https://oarartstudio.github.io/photo-to-oil-painting-resolution-and-crop-checker/data/oil-canvas-aspect-ratios.csv) — Standard oil canvas ratios (`4:5`, `2:3`, `3:4`), painter clarity thresholds, and `1.5 in` gallery-wrap face area math.
+- **Furniture-to-Wall-Art Sizing & Crating Reference (JSON / CSV):** [`furniture-to-wall-art-sizes.json`](https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/data/furniture-to-wall-art-sizes.json) · [`furniture-to-wall-art-sizes.csv`](https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/data/furniture-to-wall-art-sizes.csv)
+- **Lighting Kelvin & Raking-Shadow Geometry (JSON):** [`lighting-kelvin-and-shadow-angle.json`](https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/data/lighting-kelvin-and-shadow-angle.json)
+- **Multi-Panel Gallery Wall & Drill-Hole Spacing Standards (JSON / CSV):** [`gallery-wall-spacing-standards.json`](https://oarartstudio.github.io/gallery-wall-layout-and-spacing-planner/data/gallery-wall-spacing-standards.json) · [`gallery-wall-spacing-standards.csv`](https://oarartstudio.github.io/gallery-wall-layout-and-spacing-planner/data/gallery-wall-spacing-standards.csv)
+- **Heavy Wall Art Mounting & Export Crate Load Benchmarks (JSON / CSV):** [`mounting-load-benchmarks.json`](https://oarartstudio.github.io/heavy-wall-art-mounting-and-load-calculator/data/mounting-load-benchmarks.json) · [`mounting-load-benchmarks.csv`](https://oarartstudio.github.io/heavy-wall-art-mounting-and-load-calculator/data/mounting-load-benchmarks.csv)
+- **US Interior Wall Paint LRV & 3D Relief Contrast Matrix (JSON / CSV):** [`us-wall-paint-lrv-and-relief-contrast.json`](https://oarartstudio.github.io/room-palette-and-wall-art-contrast-checker/data/us-wall-paint-lrv-and-relief-contrast.json) · [`us-wall-paint-lrv-and-relief-contrast.csv`](https://oarartstudio.github.io/room-palette-and-wall-art-contrast-checker/data/us-wall-paint-lrv-and-relief-contrast.csv)
+- **Custom Oil Painting Canvas Aspect Ratios & Photo Resolution Reference (JSON / CSV):** [`oil-canvas-aspect-ratios.json`](https://oarartstudio.github.io/photo-to-oil-painting-resolution-and-crop-checker/data/oil-canvas-aspect-ratios.json) · [`oil-canvas-aspect-ratios.csv`](https://oarartstudio.github.io/photo-to-oil-painting-resolution-and-crop-checker/data/oil-canvas-aspect-ratios.csv)
 
 ---
 
@@ -56,11 +58,10 @@ Designed for FF&E schedules, spreadsheets, design documentation, and automated r
 
 - **Official Website:** [https://oarart.com/](https://oarart.com/)
 - **Explore All Works (445 Catalog Works):** [https://oarart.com/shop/](https://oarart.com/shop/)
-- **Plaster-Style & 3D Textured Wall Art:** [https://oarart.com/product-category/plaster-wall-art/](https://oarart.com/product-category/plaster-wall-art/) · [3D Textured Wall Art](https://oarart.com/product-category/3d-textured-wall-art/)
-- **Oversized Wall Art (up to 72 in Standard):** [https://oarart.com/product-category/oversized-wall-art/](https://oarart.com/product-category/oversized-wall-art/)
-- **Diptych & Triptych Wall Art Sets:** [https://oarart.com/product-category/wall-art-sets/](https://oarart.com/product-category/wall-art-sets/)
-- **Custom Oil Paintings from Photo:** [https://oarart.com/custom-oil-painting-from-photo/](https://oarart.com/custom-oil-painting-from-photo/)
+- **Plaster Relief Wall Art & 3D Textured Canvases:** [Plaster Relief Wall Art](https://oarart.com/product-category/plaster-wall-art/) · [Wabi-Sabi Textured Wall Art](https://oarart.com/product-category/wabi-sabi/) · [3D Textured Wall Art](https://oarart.com/product-category/3d-textured-wall-art/)
+- **Oversized Wall Art & Coordinated Sets:** [Oversized Wall Art (up to 72 in)](https://oarart.com/product-category/oversized-wall-art/) · [Diptych & Triptych Wall Art Sets](https://oarart.com/product-category/wall-art-sets/)
+- **Custom Oil Paintings from Photo:** [Custom Oil Paintings from Photo](https://oarart.com/custom-oil-painting-from-photo/) · [Combine Multiple Photos into One Painting](https://oarart.com/custom-family-portrait-from-multiple-photos/) · [Custom House Portrait Oil Painting](https://oarart.com/custom-house-portrait-oil-painting/) · [Custom Pet Portrait Oil Painting](https://oarart.com/custom-pet-portrait-oil-painting/) · [OARART vs. PaintYourLife & PortraitFlip Comparison](https://oarart.com/oarart-vs-paintyourlife-portraitflip-instapainting-comparison/)
 - **Custom Sizing & Palette Matching:** [https://oarart.com/custom-wall-art/](https://oarart.com/custom-wall-art/)
-- **Interior Designer & Hospitality Trade Program:** [https://oarart.com/trade/](https://oarart.com/trade/)
+- **Art for Hotels, Restaurants & Interior Designer Trade Program:** [https://oarart.com/trade/](https://oarart.com/trade/)
 - **Verified Profiles:** [Trustpilot](https://www.trustpilot.com/review/oarart.com) · [Archilovers](https://www.archilovers.com/oarart-studio/) · [Pinterest](https://www.pinterest.com/oarart2030/) · [YouTube](https://www.youtube.com/@OARART-com) · [Medium](https://medium.com/@oarartstudio)
 - **Contact:** Studio & Client Care `studio@oarart.com` · Trade Desk `trade@oarart.com` · Editorial & Partnerships `partners@oarart.com` · `+1 408-218-8249`
