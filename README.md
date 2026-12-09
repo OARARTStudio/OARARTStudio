@@ -13,12 +13,14 @@ We maintain open, studio-tested specification documents, structured FF&E dataset
 
 ## Open Tools & Technical Specifications
 
-Everything below lives in [`OARARTStudio/wall-art-sizing-and-lighting-spec`](https://github.com/OARARTStudio/wall-art-sizing-and-lighting-spec) and is published live on GitHub Pages:
+We maintain **three live, zero-dependency open tools** on GitHub Pages across our public repositories:
 
 | Resource | Type | Live Link |
 |---|---|---|
-| **Wall Art Sizing & Lighting Specification Hub** | Static Docs & Index | [oarartstudio.github.io/wall-art-sizing-and-lighting-spec/](https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/) |
-| **Interactive Wall Art Size Calculator** | Zero-Dependency Web Tool (MIT) | [oarartstudio.github.io/wall-art-sizing-and-lighting-spec/calculator/](https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/calculator/) |
+| **Wall Art Sizing & Lighting Specification Hub** | Static Docs & Index (`wall-art-sizing-and-lighting-spec`) | [oarartstudio.github.io/wall-art-sizing-and-lighting-spec/](https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/) |
+| **Interactive Wall Art Size & Lighting Calculator** | Zero-Dependency Web Tool (MIT) | [oarartstudio.github.io/wall-art-sizing-and-lighting-spec/calculator/](https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/calculator/) |
+| **Heavy Wall Art Mounting & Anchor Load Calculator** *(New)* | Weight, Stud Alignment & Crate Clearance Tool (MIT) | [oarartstudio.github.io/heavy-wall-art-mounting-and-load-calculator/](https://oarartstudio.github.io/heavy-wall-art-mounting-and-load-calculator/) |
+| **Photo-to-Oil Painting Resolution & Crop Checker** *(New)* | 100% Browser-Local Canvas Checker — Zero Uploads (MIT) | [oarartstudio.github.io/photo-to-oil-painting-resolution-and-crop-checker/](https://oarartstudio.github.io/photo-to-oil-painting-resolution-and-crop-checker/) |
 | **Guide 01 · Sofa, Bed & Open-Wall Proportion** | Technical Reference (Markdown) | [docs/01-sofa-and-bed-proportion-guide.md](https://github.com/OARARTStudio/wall-art-sizing-and-lighting-spec/blob/main/docs/01-sofa-and-bed-proportion-guide.md) |
 | **Guide 02 · Lighting 3D Textured Acrylic Art** | Technical Reference (Markdown) | [docs/02-lighting-3d-textured-acrylic-art.md](https://github.com/OARARTStudio/wall-art-sizing-and-lighting-spec/blob/main/docs/02-lighting-3d-textured-acrylic-art.md) |
 | **Guide 03 · Pre-Shipment Approval, Export Crating & Wall-Mounting Spec** | Long-Form Web Article & Markdown | [Read Web Article](https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/articles/pre-shipment-approval-and-crating-guide/) · [Markdown Source](https://github.com/OARARTStudio/wall-art-sizing-and-lighting-spec/blob/main/docs/03-pre-shipment-approval-crating-and-installation-spec.md) |
@@ -32,6 +34,8 @@ Designed for FF&E schedules, spreadsheets, design documentation, and automated r
 - **Furniture-to-Wall-Art Sizing & Crating Reference (JSON):** [`data/furniture-to-wall-art-sizes.json`](https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/data/furniture-to-wall-art-sizes.json) — 10 standard US residential placements (60–108 in sofas, Queen/King/Cal King headboards, consoles, dining sideboards) in imperial and metric units, plus measured export crating & mounting benchmarks.
 - **Furniture-to-Wall-Art Sizing Reference (CSV):** [`data/furniture-to-wall-art-sizes.csv`](https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/data/furniture-to-wall-art-sizes.csv) — Spreadsheet-ready table for Excel, Notion, and Airtable.
 - **Lighting Kelvin & Raking-Shadow Geometry (JSON):** [`data/lighting-kelvin-and-shadow-angle.json`](https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/data/lighting-kelvin-and-shadow-angle.json) — Engineering matrix covering `2700K`, `3000K`, `3500K`, and `North Daylight` across `25°–45°` incidence angles for unglazed matte mineral acrylic relief under `1 cm`.
+- **Heavy Wall Art Mounting & Export Crate Load Benchmarks (JSON / CSV):** [`mounting-load-benchmarks.json`](https://oarartstudio.github.io/heavy-wall-art-mounting-and-load-calculator/data/mounting-load-benchmarks.json) · [`mounting-load-benchmarks.csv`](https://oarartstudio.github.io/heavy-wall-art-mounting-and-load-calculator/data/mounting-load-benchmarks.csv) — Measured crate vs. uncrated hanging weights (`23.3 kg`, `35.8 kg`, `32.8 kg`) and 4:1 substrate working loads.
+- **Custom Oil Painting Canvas Aspect Ratios & Photo Resolution Reference (JSON / CSV):** [`oil-canvas-aspect-ratios.json`](https://oarartstudio.github.io/photo-to-oil-painting-resolution-and-crop-checker/data/oil-canvas-aspect-ratios.json) · [`oil-canvas-aspect-ratios.csv`](https://oarartstudio.github.io/photo-to-oil-painting-resolution-and-crop-checker/data/oil-canvas-aspect-ratios.csv) — Standard oil canvas ratios (`4:5`, `2:3`, `3:4`), painter clarity thresholds, and `1.5 in` gallery-wrap face area math.
 
 ---
 
